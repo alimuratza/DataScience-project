@@ -1,0 +1,20 @@
+
+Call:
+lm(formula = SME_Growth_Ratio ~ Digital_Growth, data = merged_data)
+
+Residuals:
+      Min        1Q    Median        3Q       Max 
+-0.186843 -0.007143 -0.000270  0.012636  0.103170 
+
+Coefficients:
+                Estimate Std. Error t value Pr(>|t|)    
+(Intercept)    1.0383514  0.0089650 115.822   <2e-16 ***
+Digital_Growth 0.0008451  0.0009054   0.933    0.354    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.03773 on 59 degrees of freedom
+  (11 observations deleted due to missingness)
+Multiple R-squared:  0.01455,	Adjusted R-squared:  -0.00215 
+F-statistic: 0.8713 on 1 and 59 DF,  p-value: 0.3544
+
